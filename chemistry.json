@@ -204,9 +204,7 @@
 	{
 	    "id": "Y",
 	    "kappa": {
-		"type": "stochastic A",
-		"f1":   2.925E15,
-		"f2":   3.059E15,
+		"type": "stochastic B",
 		"chi min": 2.625E-2,
 		"chi max": 1.5,
 		"neutral": "O2"
@@ -227,7 +225,7 @@
 	    "max E/N" : 1000.0,
 	    "num points" : 1000,
 	    "spacing" : "exponential",
-            //            "gradient correction": "e",
+            "gradient correction": "e",
 	    "plot": true
 	},
 	{
@@ -242,7 +240,7 @@
 	    "max E/N" : 1000.0,
 	    "num points" : 1000,
 	    "spacing" : "exponential",
-            //            "gradient correction": "e",
+            "gradient correction": "e",
 	    "plot": true
 	},
 	{
@@ -282,7 +280,8 @@
 	{
 	    "reaction": "Y + (O2) -> e + O2+"
 	}
-    ],    "dielectric emission":
+    ],
+    "dielectric emission":
     [
 	{
 	    "reaction": "Y -> @",
