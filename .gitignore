@@ -1,5 +1,6 @@
 pout.*
 *.hdf5
+*.ex
 d/
 o/
 f/
